@@ -17,12 +17,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2600&pause=900&color=D98EFF&center=true&vCenter=true&width=880&lines=Hey,+I'm+Aya+Mouate+%E2%9C%A8;Computer+Science+Student+%E2%80%A2+Builder+%E2%80%A2+Curious+Mind;Systems+/+AI+/+Algorithms" alt="typing banner">
 </a>
 
+
+
 <br>
-
-<!-- 42 BADGE -->
-<img src="https://badge.mediaplus.ma/binary/aymouate" alt="aymouate's 42 stats">
-
-<br><br>
 
 <!-- SOCIALS - add LinkedIn / Instagram / X here the same way if you want them. -->
 <a href="https://github.com/Ayamouate"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=d98eff" alt="GitHub"></a>&nbsp;&nbsp;
@@ -34,7 +31,7 @@
 
 </div>
 
----
+
 
 
 ## This is me :)
