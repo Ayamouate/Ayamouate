@@ -40,11 +40,14 @@
 
 *Exploring systems, AI, algorithms, and the magic behind how things work.*
 
-- 🎓 Computer Science student at **1337 (42 Network)** & **UCA**
-- 💻 Interested in **systems programming, AI & web technologies**
-- 🧠 I enjoy solving algorithmic and optimization problems
-- 🚀 Building projects that push me beyond my comfort zone
-- ✨ *Dream big. Work smart. Stay kind.*
+<ul>
+  <li>🎓 <strong>Software Engineering student at 1337 (42 Network)</strong>.
+  <li>💻 Passionate about <strong>Software Engineering, Artificial Intelligence, and building practical solutions</strong>.</li>
+  <li>🧠 Experienced with <strong>C, Python, and Java</strong>, with a strong interest in algorithms, problem-solving, and software design.</li>
+  <li>🤖 Exploring <strong>AI, Large Language Models (LLMs), and Retrieval-Augmented Generation (RAG)</strong> through hands-on projects.</li>
+  <li>🚀 Constantly learning, experimenting with new technologies, and turning ideas into working projects.</li>
+  <li>✨ <em>Dream big. Work smart. Stay curious.</em></li>
+</ul>
 
 <br>
 
@@ -132,7 +135,7 @@
 
 <br><br>
 
-### ✨ Dream big. Work smart. Stay kind. ✨
+### ✨ Dream big. Work smart. Stay curious. ✨
 
 <i>Thanks for stopping by 🌸</i>
 
